@@ -1,0 +1,8 @@
+# Environment variables (contains private keys/passwords)
+.env
+
+# Dependencies (external packages that shouldn't be tracked)
+node_modules/
+
+# Operating system files (macOS specific)
+.DS_Store
